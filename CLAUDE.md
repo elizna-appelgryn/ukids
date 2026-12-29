@@ -26,3 +26,17 @@ viewer switch between the two views.
 
 Apply this same toggle/exclusion pattern to any new serving report or
 dashboard built from this data going forward.
+
+## Scheduling rules (Elizna, 2026-12-29)
+
+- Entrance greeter, New Visitors and Know-it-all happen before the service.
+  They never count towards the number of services or consecutive serving.
+- Five-Sunday month: serving girls and leaders 5 services, directors 8 where
+  possible. Stay as close as possible to the required number; flag anyone over.
+- Serving every Sunday is fine as long as it is once per Sunday.
+- Balance mornings and evenings per person. Nobody serves only one of them
+  unless that is all she offered.
+- Follow her form answer: "one service per Sunday" or "both services".
+- Whoever served most last month is considered last, as a tie-breaker.
+- Rosters: "No Service" and X in the workbook mean leave it empty.
+- Never risk submitted availability. Back up and compare before and after.
