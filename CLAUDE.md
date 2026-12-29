@@ -39,7 +39,10 @@ dashboard built from this data going forward.
 - Serving every Sunday is fine as long as it is once per Sunday.
 - Balance mornings and evenings per person. Nobody serves only one of them
   unless that is all she offered.
-- Follow her form answer: "one service per Sunday" or "both services".
+- No choice between one or both services per Sunday any more (2026-12-29): not
+  on the form, not in scheduling. Old answers stay stored but are ignored.
+- Polokwane is staffed by its own team only (2026-12-29). Pretoria directors and
+  leaders are not asked about it and not auto-scheduled there.
 - Whoever served most last month is considered last, as a tie-breaker.
 - Rosters: "No Service" and X in the workbook mean leave it empty.
 - Never risk submitted availability. Back up and compare before and after.
