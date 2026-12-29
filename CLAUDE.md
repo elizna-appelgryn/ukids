@@ -53,6 +53,8 @@ dashboard built from this data going forward.
   on the form, not in scheduling. Old answers stay stored but are ignored.
 - Polokwane is staffed by its own team only (2026-12-29). Pretoria directors and
   leaders are not asked about it and not auto-scheduled there.
+- Leaders and directors serve the most they can (their dates, same limits) before
+  serving girls are scheduled (2026-12-29).
 - Whoever served most last month is considered last, as a tie-breaker.
 - Rosters: "No Service" and X in the workbook mean leave it empty.
 - Never risk submitted availability. Back up and compare before and after.
