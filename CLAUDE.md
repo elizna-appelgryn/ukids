@@ -44,6 +44,8 @@ dashboard built from this data going forward.
 - Flagged cells are coloured in completely, with Accept and Reject. No orange
   (services in a row) flag for someone who offered only the form's minimum
   number of dates or fewer: she limited the choice herself (2026-12-29).
+  Auto-scheduling also ignores the in-a-row limit for her; the monthly,
+  morning and evening limits still apply.
 - Serving every Sunday is fine as long as it is once per Sunday.
 - Balance mornings and evenings per person. Nobody serves only one of them
   unless that is all she offered.
