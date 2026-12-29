@@ -48,3 +48,5 @@ dashboard built from this data going forward.
 - Directors rotate through all director roles. Leaders rotate between class
   roles and the outside roles they listed (hall assistant, runner, storeroom,
   prep patrol).
+- Open spots in class (assistant, nappies, bags) are filled before any role
+  outside class (greeter, runner, storeroom, prep patrol).
