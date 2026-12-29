@@ -31,8 +31,11 @@ dashboard built from this data going forward.
 
 - Entrance greeter, New Visitors and Know-it-all happen before the service.
   They never count towards the number of services or consecutive serving.
-- Five-Sunday month: serving girls and leaders 5 services, directors 8 where
-  possible. Stay as close as possible to the required number; flag anyone over.
+- Same limit for everyone, directors included: 5 services in a five-Sunday
+  month, 4 otherwise (changed 2026-12-29; directors used to be 8/6).
+- When someone reaches a limit (monthly, or services in a row), leave the
+  position open. Auto-scheduling never goes over; only a hand placement can,
+  and that is flagged.
 - Serving every Sunday is fine as long as it is once per Sunday.
 - Balance mornings and evenings per person. Nobody serves only one of them
   unless that is all she offered.
