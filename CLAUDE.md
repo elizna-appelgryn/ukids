@@ -40,3 +40,11 @@ dashboard built from this data going forward.
 - Whoever served most last month is considered last, as a tie-breaker.
 - Rosters: "No Service" and X in the workbook mean leave it empty.
 - Never risk submitted availability. Back up and compare before and after.
+- Brooklyn Entrance Greeter & Runner (`BE`) counts as serving in scheduling,
+  because she is also a runner (2026-12-29). The report toggle is unchanged.
+- Gaps cascade down: free directors take leader positions they listed; leaders
+  take assistant, nappies and bags. A director may also move to a gap when
+  another free director can take over her post.
+- Directors rotate through all director roles. Leaders rotate between class
+  roles and the outside roles they listed (hall assistant, runner, storeroom,
+  prep patrol).
