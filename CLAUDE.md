@@ -33,6 +33,8 @@ dashboard built from this data going forward.
   They never count towards the number of services or consecutive serving.
 - Same limit for everyone, directors included: 5 services in a five-Sunday
   month, 4 otherwise (changed 2026-12-29; directors used to be 8/6).
+  Tygerberg directors match their team too (3 evenings, or 2). The form still
+  asks directors to offer more dates than others; that is not a limit.
 - When someone reaches a limit (monthly, or services in a row), leave the
   position open. Auto-scheduling never goes over; only a hand placement can,
   and that is flagged.
