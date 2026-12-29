@@ -35,7 +35,8 @@ dashboard built from this data going forward.
   month, 4 otherwise (changed 2026-12-29; directors used to be 8/6).
   At campuses with both services that is 2 mornings + 2 evenings, or 3 + 2
   either way in a five-Sunday month; never more of one service than that.
-  Tygerberg directors match their team too (3 evenings, or 2). The form still
+  Evening-only campuses (Tygerberg, Nelspruit, Polokwane) all have the same
+  limit, directors included: 3 evenings, or 2 in a four-Sunday month. The form still
   asks directors to offer more dates than others; that is not a limit.
 - When someone reaches a limit (monthly, or services in a row), leave the
   position open. Auto-scheduling never goes over; only a hand placement can,
