@@ -38,6 +38,9 @@ dashboard built from this data going forward.
 - When someone reaches a limit (monthly, or services in a row), leave the
   position open. Auto-scheduling never goes over; only a hand placement can,
   and that is flagged.
+- Flagged cells are coloured in completely, with Accept and Reject. No orange
+  (services in a row) flag for someone who offered only the form's minimum
+  number of dates or fewer: she limited the choice herself (2026-12-29).
 - Serving every Sunday is fine as long as it is once per Sunday.
 - Balance mornings and evenings per person. Nobody serves only one of them
   unless that is all she offered.
