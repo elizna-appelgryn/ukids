@@ -69,6 +69,6 @@ dashboard built from this data going forward.
 - Open spots in class (assistant, nappies, bags) are filled before any role
   outside class (leaders-only hall assistant, greeter, runner, storeroom, prep
   patrol).
-- Yellow cell: one person on two positions on the same Sunday (2026-12-30), with
-  Approve and Decline; the administrator decides. Always for two positions in the
-  same service; for morning + evening only when one was placed by hand.
+- Yellow cell: one person on two positions in the same service (2026-12-30),
+  with Approve and Decline; the administrator decides. Morning + evening is two
+  different services and is never flagged; only going over a limit is.
